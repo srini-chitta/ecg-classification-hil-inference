@@ -1,0 +1,30 @@
+# Ignore all data files and subdirectories
+data/
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+
+# Data
+data/
+outputs/
+
+# Models
+models/
+
+# VS Code
+.vscode/
+
+# Logs and environment
+logs/
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/

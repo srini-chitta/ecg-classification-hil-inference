@@ -1,0 +1,26 @@
+flask
+werkzeug
+# For PDF to PNG conversion, you need poppler (system package, not pip):
+# macOS: brew install poppler
+# Ubuntu: sudo apt-get install poppler-utils
+#
+# poppler provides the 'pdftoppm' utility required by pdf2image. This cannot be installed via pip.
+pdf2image
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+torch
+torchvision
+torch
+torchvision
+scikit-image
+opencv-python
+pillow
+pytesseract
+pdf2image
+joblib
+pyyaml
+pytest
+numpy
